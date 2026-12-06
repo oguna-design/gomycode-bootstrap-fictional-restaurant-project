@@ -1,4 +1,4 @@
-# 🔥 Kuni Grill: Restaurant Landing Page
+# Kuni Grill: Restaurant Landing Page
 
 A responsive one-page website for **Kuni Grill**, a fictional wood-fire grill in Kilimani, Nairobi. Built with **Bootstrap 5** and its grid system for the GoMyCode Full Stack *Bootstrap & Grid System* checkpoint.
 
