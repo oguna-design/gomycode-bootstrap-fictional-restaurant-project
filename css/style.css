@@ -1,0 +1,55 @@
+/* ===== STAGE 1: THEME (your brand on top of Bootstrap) ===== */
+
+/* CSS Variables */
+:root {
+  --kuni-ember: #e8590c; /* fire orange */
+  --kuni-ember-dark: #c2410c; /* hover color */
+  --kuni-cream: #fff8f1; /* warm background color */
+}
+
+body {
+  font-family: "inter", sans-serif;
+  background-color: var(--kuni-cream);
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+}
+
+/* Text color */
+.text-ember {
+  color: var(--kuni-ember) !important;
+}
+
+/* Button colors */
+.btn-ember {
+  background-color: var(--kuni-ember);
+  color: #ffffff;
+  border: none;
+
+  &:hover {
+    background-color: var(--kuni-ember-dark);
+    color: #ffffff;
+  }
+}
+/* ===== STAGE 3: HERO ===== */
+.hero {
+  min-height: 90vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Bootstrap has no class for background photo - so its styling goes into CSS */
+
+/* ===== STAGE 4: MENU ===== */
+.menu-photo {
+  height: 220px;
+  object-fit: cover;
+}

@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kuni Grill | Wood-fired in Nairobi</title>
+
+    <!-- STAGE 0: Bootstrap CSS, Bootstrap Icons, Google Fonts, then YOUR css (last) -->
+
+    <!-- BOOTSTRAP VERSION 5.3.9 -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    />
+    <!-- BOOTSTRAP ICONS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <!-- GOOGLE FONTS (Inter + Playfair Display) -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700;800&display=swap"
+    />
+    <!-- FONTS FROM gstatic -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- MY LOCAL CSS FILE -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <!-- ---------------------------------------------------------------- -->
+  <body>
+    <!-- ================== STAGE 2: HEADER / NAVBAR ================= -->
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container">
+          <!-------- LOGO --------->
+          <a class="navbar-brand fw-bold" href="#home"
+            ><i class="bi bi-fire text-ember"></i> Kuni Grill</a
+          >
+
+          <!-------- BUTTON --------->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!--
+          1. class="navbar-toggler" - enables the burger button to be shown on small screens
+          2. type="button" - just says 'this is a button'
+          3. data-bs-toggle="collapse" - establishes the switch i.e openinh/closing
+          4. data-bs-target="#mainNav" - X
+          5. aria-label="Toggle navigation" - Tells screen readers that the button has no words, only 3 lines
+          span class="navbar-toggler-icon" - The actual picture of 3 lines (≡). Bootstrap draws it.
+          -->
+
+          <!--------- THE LINKS --------->
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#menu">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =================================================================== STAGE 3: HERO ===============================================================-->
+      <section
+        id="home"
+        class="hero d-flex justify-content-center align-items-center text-center text-light"
+      >
+        <div class="container">
+          <p class="text-uppercase small fw-semibold text-ember mb-2">
+            Wood-fired since 2019
+          </p>
+          <h1 class="display-3 fw-bold mb-3">Fire. Flavour. Family.</h1>
+          <p class="lead mb-4">
+            Nairobi's slow-fire grill. Nyama choma done properly, every single
+            night.
+          </p>
+          <a href="#menu" class="btn btn-ember btn-lg rounded-pill px-4"
+            >See the menu</a
+          >
+        </div>
+      </section>
+
+      <!-- ============================================================= STAGE 4: MENU 
+       ============================================================ -->
+      <section id="menu" class="py-5">
+        <div class="container">
+          <!-------------------------------- TITLE BLOCK ------------->
+          <div class="text-center mb-5">
+            <h2 class="display-6 fw-bold">Our Menu</h2>
+            <p class="text-secondary">
+              Everything we serve touches the fire first.
+            </p>
+          </div>
+
+          <!-- ---------------------------- MENU ITEMS ROW -------------->
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <!--- MENU ITEM 1 -->
+            <div class="col">
+              <div
+                class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+              >
+                <!-- IMAGE -->
+                <img
+                  src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80"
+                  alt="Mixed grill skewers on a board"
+                  class="card-img-top menu-photo"
+                />
+                <!-- image is set to object-fit: cover; in CSS -->
+
+                <!-- CARD BODY -->
+
+                <div class="card-body">
+                  <span class="badge rounded-pill text-bg-warning mb-2"
+                    >Chef's pick</span
+                  >
+                  <div
+                    class="d-flex gap-2 justify-content-between align-items-start"
+                  >
+                    <h3 class="card-title h5 fw-bold">Kuni Mixed Grill</h3>
+                    <span class="fw-bold text-ember text-nowrap"
+                      >KES 1,850</span
+                    >
+                  </div>
+                  <p class="card-text text-secondary">
+                    Beef, chicken and mshikaki skewers, roast potatoes and our
+                    house pili pili.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- MENU ITEM 2 -->
+            <div class="col">
+              <div
+                class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+              >
+                <!-- IMAGE -->
+                <img
+                  src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80"
+                  alt="Glazed ribs on a wooden board"
+                  class="card-img-top menu-photo"
+                />
+                <!-- image is set to object-fit: cover; in CSS -->
+
+                <!-- CARD BODY -->
+
+                <div class="card-body">
+                  <span class="badge rounded-pill text-bg-dark mb-2"
+                    >Slow Fire</span
+                  >
+                  <div
+                    class="d-flex gap-2 justify-content-between align-items-start"
+                  >
+                    <h3 class="card-title h5 fw-bold">Honey Pork Ribs</h3>
+                    <span class="fw-bold text-ember text-nowrap"
+                      >KES 1,600</span
+                    >
+                  </div>
+                  <p class="card-text text-secondary">
+                    Six hours over the coals, glazed with honey and dhania,
+                    served with kachumbari.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- MENU ITEM 3 -->
+            <div class="col">
+              <div
+                class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+              >
+                <!-- IMAGE -->
+                <img
+                  src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"
+                  alt="Spiced rice in a black pan"
+                  class="card-img-top menu-photo"
+                />
+                <!-- image is set to object-fit: cover; in CSS -->
+
+                <!-- CARD BODY -->
+
+                <div class="card-body">
+                  <span class="badge rounded-pill text-bg-success mb-2"
+                    >Vegetarian</span
+                  >
+                  <div
+                    class="d-flex gap-2 justify-content-between align-items-start"
+                  >
+                    <h3 class="card-title h5 fw-bold">Coastal Pilau</h3>
+                    <span class="fw-bold text-ember text-nowrap">KES 750</span>
+                  </div>
+                  <p class="card-text text-secondary">
+                    Spiced rice the Mombasa way, with roasted vegetables and a
+                    squeeze of lime.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- MENU ITEM 4 -->
+            <div class="col">
+              <div
+                class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+              >
+                <!-- IMAGE -->
+                <img
+                  src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=80"
+                  alt="Sliced steak with chips"
+                  class="card-img-top menu-photo"
+                />
+                <!-- image is set to object-fit: cover; in CSS -->
+
+                <!-- CARD BODY -->
+
+                <div class="card-body">
+                  <span class="badge rounded-pill text-bg-dark mb-2"
+                    >Slow Fire</span
+                  >
+                  <div
+                    class="d-flex gap-2 justify-content-between align-items-start"
+                  >
+                    <h3 class="card-title h5 fw-bold">Steak & Masala Chips</h3>
+                    <span class="fw-bold text-ember text-nowrap"
+                      >KES 2,100</span
+                    >
+                  </div>
+                  <p class="card-text text-secondary">
+                    Sirloin off the fire, sliced thick, with masala chips tossed
+                    in our spice mix.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- MENU ITEM 5 -->
+            <div class="col">
+              <div
+                class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+              >
+                <!-- IMAGE -->
+                <img
+                  src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=80"
+                  alt="Sliced brisket on a board"
+                  class="card-img-top menu-photo"
+                />
+                <!-- image is set to object-fit: cover; in CSS -->
+
+                <!-- CARD BODY -->
+
+                <div class="card-body">
+                  <span class="badge rounded-pill text-bg-warning mb-2"
+                    >Chef's Pick</span
+                  >
+                  <div
+                    class="d-flex gap-2 justify-content-between align-items-start"
+                  >
+                    <h3 class="card-title h5 fw-bold">Smoked Brisket</h3>
+                    <span class="fw-bold text-ember text-nowrap"
+                      >KES 1,950</span
+                    >
+                  </div>
+                  <p class="card-text text-secondary">
+                    Twelve-hour smoked beef brisket with ugali or chapati, your
+                    call.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- MENU ITEM 6 -->
+            <div class="col">
+              <div
+                class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+              >
+                <!-- IMAGE -->
+                <img
+                  src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?w=800&q=80"
+                  alt="Fresh garden salad in a bowl"
+                  class="card-img-top menu-photo"
+                />
+                <!-- image is set to object-fit: cover; in CSS -->
+
+                <!-- CARD BODY -->
+
+                <div class="card-body">
+                  <span class="badge rounded-pill text-bg-success mb-2"
+                    >Vegetarian</span
+                  >
+                  <div
+                    class="d-flex gap-2 justify-content-between align-items-start"
+                  >
+                    <h3 class="card-title h5 fw-bold">Kuni Garden Salad</h3>
+                    <span class="fw-bold text-ember text-nowrap">KES 650</span>
+                  </div>
+                  <p class="card-text text-secondary">
+                    Greens, avocado, roasted maize and a passion fruit dressing.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================== =STAGE 5: ABOUT US ================================================================ -->
+      <section id="about" class="py-5 bg-white">
+        <div class="container">
+          <div class="row align-items-center g-4 g-lg-5">
+            <!-- .row - comes with its own styling i.e
+                      1. display: flex;
+                      2. flex-wrap: wrap;
+             -->
+
+            <!-------- COL 1 - IMAGE -->
+            <div class="col-md-6">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000&q=80"
+                alt="Inside the Kuni Grill dining room"
+                class="img-fluid rounded-4 shadow"
+              />
+              <!-- img-fluid = max-width:100%; + height:auto; -->
+            </div>
+
+            <!--------- COL 2 - CONTENT  -->
+            <div class="col-md-6">
+              <p class="small text-uppercase fw-semibold text-ember mb-2">
+                About us
+              </p>
+              <h2 class="display-6 fw-bold mb-3">
+                Started with one jiko and a big idea
+              </h2>
+              <p class="text-secondary">
+                Kuni Grill began in 2019 as a weekend jiko on a Kilimani
+                rooftop. Friends came for the nyama, then brought their friends.
+                Today we cook everything over real wood fire, and the recipes
+                are still the ones Mama Wanjiru taught us.
+              </p>
+              <p class="text-secondary mb-4">
+                No microwaves, no shortcuts. If it's on the menu, it met the
+                fire first.
+              </p>
+
+              <!---- Highlights -->
+              <div class="row text-center g-3 row-cols-3">
+                <div class="col">
+                  <p class="h3 fw-bold text-ember mb-0">7</p>
+                  <p class="small text-secondary mb-0">years grilling</p>
+                </div>
+                <div class="col">
+                  <p class="h3 fw-bold text-ember mb-0">40k+</p>
+                  <p class="small text-secondary mb-0">plates served</p>
+                </div>
+                <div class="col">
+                  <p class="h3 fw-bold text-ember mb-0">4.8</p>
+                  <p class="small text-secondary mb-0">Google rating</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 6: CONTACT -->
+      <section id="contact" class="py-5 container">
+        <div class="row g-4 g-lg-5">
+          <!----------- LEFT COLUMN --------->
+          <div class="col-lg-5">
+            <h2 class="display-6 fw-bold mb-3">Book a table</h2>
+            <p class="text-secondary mb-4">
+              Birthday, date night or the whole chama? Send us a message and
+              we'll hold the best table for you.
+            </p>
+            <ul class="list-unstyled">
+              <li class="mb-3">
+                <i class="bi bi-geo-alt-fill text-ember me-2"></i>
+                Argwings Kodhek Rd, Kilimani, Nairobi
+              </li>
+              <li class="mb-3">
+                <i class="bi bi-clock-fill text-ember me-2"></i>
+                Tue to Sun, 12pm to 11pm
+              </li>
+              <li class="mb-3">
+                <i class="bi bi-telephone-fill text-ember me-2"></i>
+                +254 700 000 000
+              </li>
+            </ul>
+          </div>
+          <!------------ RIGHT COLUMN (FORM) -------->
+          <div class="col-lg-7">
+            <form action="" class="card border-0 shadow-sm rounded-4 p-4">
+              <!-- Form Row -->
+              <div class="row g-3">
+                <!-- Name Input -->
+                <div class="col-md-6">
+                  <label class="form-label w-100"
+                    >Name
+                    <input
+                      type="text"
+                      name="name"
+                      class="form-control mt-1"
+                      placeholder="Your Name"
+                      required
+                    />
+                  </label>
+                </div>
+
+                <!-- Email input -->
+                <div class="col-md-6">
+                  <label class="form-label w-100"
+                    >Email
+                    <input
+                      type="email"
+                      name="email"
+                      class="form-control mt-1"
+                      placeholder="you@example.com"
+                      required
+                    />
+                  </label>
+                </div>
+
+                <!-- Message Input -->
+                <div class="col-12">
+                  <label class="form-label w-100"
+                    >Message
+                    <textarea
+                      name="message"
+                      rows="5"
+                      class="form-control mt-1"
+                      placeholder="Date, time and how many people"
+                      required
+                    ></textarea>
+                  </label>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-12">
+                  <button
+                    type="submit"
+                    class="w-100 btn btn-ember btn-lg rounded-pill"
+                  >
+                    Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- STAGE 7: FOOTER -->
+    <footer class="bg-dark text-white-50 py-4">
+      <div
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"
+      >
+        <!-- Footer Copyright Statement -->
+        <p class="small mb-0">&copy; 2026 Kuni Grill. All rights reserved.</p>
+
+        <!-- Footer Icons -->
+        <div class="d-flex gap-3 fs-5">
+          <a href="#" class="text-white-50" aria-label="Instagram"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a href="#" class="text-white-50" aria-label="Facebook"
+            ><i class="bi bi-facebook"></i
+          ></a>
+          <a href="#" class="text-white-50" aria-label="TikTok"
+            ><i class="bi bi-tiktok"></i
+          ></a>
+          <a href="#" class="text-white-50" aria-label="WhatsApp"
+            ><i class="bi bi-whatsapp"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- STAGE 2: Bootstrap JS goes here (last thing before the last body comment) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
